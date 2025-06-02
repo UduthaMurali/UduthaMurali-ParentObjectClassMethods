@@ -67,5 +67,23 @@ public class SampleClass {
 
     //    implement a custom .toString(){} method here.
 
-    
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+        SampleClass other = (SampleClass) obj;
+        return a == other.a && b == other.b;
+    }
+
+    @Override
+    public String toString() {
+        return "SampleClass{" +
+                "a=" + a +
+                ", b=" + b +
+                '}';
+}
 }
